@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#090909" stroke="#E07A43" stroke-opacity="0.7" stroke-width="2.5"/>
+  <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="#F5F5F5" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="600" letter-spacing="1.5">VP</text>
+</svg>
